@@ -1,85 +1,209 @@
-<p align="center">
-  <img src="assets/hero.svg" alt="Shivanshu Sinha — AI engineering, agents and systems" width="100%" />
+<div align="center">
+
+<img src="assets/xmas-hero.svg" alt="Shivanshu Sinha — Winter Wonderland Edition 2026: live snowfall, swaying aurora borealis, Santa's sleigh, glowing cabin, and illuminated Christmas tree" width="100%" />
+
+<br />
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=3000&pause=900&color=7DD3FC&center=true&vCenter=true&width=720&lines=%E2%9D%84%EF%B8%8F+Season's+Greetings+%E2%80%94+Welcome+to+my+GitHub;%F0%9F%A7%A0+AI+Engineer+in+the+Making+%C2%B7+RAG+%26+Agents;%E2%9A%A1+Backend%2C+Distributed+%26+Parallel+Systems;%F0%9F%8F%86+National+Hackathon+Winner+%C2%B7+OpenEnv+Finalist" alt="Season's Greetings · AI Engineer in the Making · RAG & Agents · Backend, Distributed & Parallel Systems · Hackathon Winner" />
+
+<p>
+  <a href="https://www.linkedin.com/in/shivanshu-sinha-a5908019b/"><img src="https://img.shields.io/badge/LinkedIn-0b1729?style=for-the-badge&logo=linkedin&logoColor=7DD3FC&labelColor=0d1f38" alt="LinkedIn" /></a>
+  <a href="mailto:shivanshusinha79@gmail.com"><img src="https://img.shields.io/badge/Email-0b1729?style=for-the-badge&logo=gmail&logoColor=F472D0&labelColor=0d1f38" alt="Email" /></a>
+  <a href="https://leetcode.com/u/Shivanshu1567/"><img src="https://img.shields.io/badge/LeetCode-0b1729?style=for-the-badge&logo=leetcode&logoColor=FBBF24&labelColor=0d1f38" alt="LeetCode" /></a>
+  <a href="https://www.geeksforgeeks.org/profile/predator_79"><img src="https://img.shields.io/badge/GeeksforGeeks-0b1729?style=for-the-badge&logo=geeksforgeeks&logoColor=34D399&labelColor=0d1f38" alt="GeeksforGeeks" /></a>
 </p>
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=18&duration=3200&pause=900&color=F472D0&center=true&vCenter=true&width=620&lines=AI+Engineer+in+the+making;RAG+%26+AI+Agents;Backend+%26+Distributed+Systems;Hackathon+Winner" alt="AI Engineer in the making · RAG & AI Agents · Backend & Distributed Systems · Hackathon Winner" />
+<p>
+  <img src="https://img.shields.io/badge/Winter_Edition-2026-0d1f38?style=flat-square&logo=snowflake&logoColor=7DD3FC&labelColor=0b1729&color=1e3a5f" alt="Winter Edition 2026" />
+  <img src="https://img.shields.io/badge/LeetCode-300%2B_Solved-0d1f38?style=flat-square&labelColor=0b1729&color=FBBF24" alt="300+ LeetCode solved" />
+  <img src="https://img.shields.io/badge/GeeksforGeeks-700%2B_Solved-0d1f38?style=flat-square&labelColor=0b1729&color=34D399" alt="700+ GeeksforGeeks solved" />
+  <img src="https://img.shields.io/badge/Codeforces-1148-0d1f38?style=flat-square&labelColor=0b1729&color=F43F5E" alt="Codeforces rating 1148" />
 </p>
 
+<img src="assets/xmas-divider.svg" alt="" width="100%" />
+
+</div>
+
+## 🎄 About Me
+
 <p align="center">
-  <a href="https://www.linkedin.com/in/shivanshu-sinha-a5908019b/"><img src="https://img.shields.io/badge/LinkedIn-171923?style=flat-square&logo=linkedin&logoColor=F472D0" alt="LinkedIn" /></a>
-  <a href="mailto:shivanshusinha79@gmail.com"><img src="https://img.shields.io/badge/Email-0D1117?style=flat-square&logo=gmail&logoColor=BD93F9" alt="Email" /></a>
-  <a href="https://leetcode.com/u/Shivanshu1567/"><img src="https://img.shields.io/badge/LeetCode-0D1117?style=flat-square&logo=leetcode&logoColor=F0B45A" alt="LeetCode" /></a>
-  <a href="https://www.geeksforgeeks.org/profile/predator_79"><img src="https://img.shields.io/badge/GeeksforGeeks-0D1117?style=flat-square&logo=geeksforgeeks&logoColor=7BC96F" alt="GeeksforGeeks" /></a>
+  <img src="assets/xmas-about.svg" alt="Animated cozy winter coding studio with Python agent editor, neural constellation snow globe with swirling snow, fairy lights, and steaming hot cocoa" width="100%" />
 </p>
 
-<img src="assets/divider.svg" alt="" width="100%" />
+<table align="center" width="100%">
+  <tr>
+    <td width="50%" valign="top">
+      <strong>🎓 Education</strong><br />
+      B.Tech in Computer Science &amp; Engineering<br />
+      <em>SRM Institute of Science and Technology, Chennai (2023–present)</em>
+    </td>
+    <td width="50%" valign="top">
+      <strong>💼 Experience</strong><br />
+      <strong>Intern · Crayon Data Pvt Ltd</strong> · <em>Mar–Jul 2025</em><br />
+      LLM, RAG &amp; AI agent solutions, REST API integrations, model evaluation, and performance optimization.
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2">
+      <strong>🚀 What I Build</strong> — RAG applications, autonomous AI agents, resilient backend services, and high-performance parallel systems.<br />
+      <strong>🧩 Problem Solving</strong> — <strong>300+</strong> LeetCode and <strong>700+</strong> GeeksforGeeks problems solved · Codeforces rating <strong>1148</strong>.
+    </td>
+  </tr>
+</table>
 
-## About Me
+<p align="center"><img src="assets/xmas-divider.svg" alt="" width="100%" /></p>
 
-<p align="center"><img src="assets/about-coding.svg" alt="Compact animated scene: code editor, neural connections, and drifting magenta particles" width="70%" /></p>
-
-- B.Tech in Computer Science and Engineering at SRM Institute of Science and Technology, Chennai (2023–present)
-- I build RAG applications, AI agents, resilient backends and parallel systems.
-- **300+** LeetCode and **700+** GeeksforGeeks problems; Codeforces rating **1148**.
-
-## Experience
-
-**Intern · Crayon Data Pvt Ltd** · Mar–Jul 2025  
-Worked on LLM, RAG and AI agent solutions, REST API integrations, model evaluation and performance optimization.
-
-## Achievements
-
-| Achievement | Result |
-|:--|:--|
-| HackNight’25 · HackClub VIT Chennai | Winner · National hackathon |
-| Meta PyTorch OpenEnv Hackathon × Scaler 2026 | Finalist · Top ~2.5% of 31,000+ teams |
-| Flipkart GRID 7.0 | National Semi-Finalist |
-| CTech (2023–27) | Top Achievers Award · Top 19 students |
-| IEEE CS SYP High Impact Zonal Event 2026 | Rank 7 |
-| HackerRank Orchestrate 2026 | Global Rank 457 |
-
-## Featured Projects
-
-| # | Project | What it does | Built with | Demo |
-|:--:|:--|:--|:--|:--:|
-| 01 | [ForgeAI](https://github.com/shivdev79/forge-ai) | Local-first agent factory that builds agents from a brief and documents, then evaluates and refines them. | ![Python](https://img.shields.io/badge/Python-000?style=flat-square&logo=python) ![Streamlit](https://img.shields.io/badge/Streamlit-000?style=flat-square&logo=streamlit) ![Ollama](https://img.shields.io/badge/Ollama-000?style=flat-square) ![Docker](https://img.shields.io/badge/Docker-000?style=flat-square&logo=docker) | [Demo (mock)](https://forge-ai-1567.streamlit.app) |
-| 02 | [AgentBoundary-v1](https://github.com/shivdev79/agent-boundary-v1) | OpenEnv RL environment teaching agents when to act, ask, escalate or refuse. | ![Python](https://img.shields.io/badge/Python-000?style=flat-square&logo=python) ![OpenEnv](https://img.shields.io/badge/OpenEnv-000?style=flat-square) ![FastAPI](https://img.shields.io/badge/FastAPI-000?style=flat-square&logo=fastapi) | [Live ↗](https://huggingface.co/spaces/Shivanshu31/agentboundary-v1) |
-| 03 | [Resilient Banking Service](https://github.com/shivdev79/Resilient-Consumer-Banking-Service) | Circuit breakers, idempotency, caching and ML-based failure prediction · 296 tests. | ![TypeScript](https://img.shields.io/badge/TypeScript-000?style=flat-square&logo=typescript) ![Node.js](https://img.shields.io/badge/Node.js-000?style=flat-square&logo=nodedotjs) ![Redis](https://img.shields.io/badge/Redis-000?style=flat-square&logo=redis) ![LightGBM](https://img.shields.io/badge/LightGBM-000?style=flat-square) ![Prometheus](https://img.shields.io/badge/Prometheus-000?style=flat-square&logo=prometheus) ![Docker](https://img.shields.io/badge/Docker-000?style=flat-square&logo=docker) | — |
-| 04 | [HPC Graph Engine](https://github.com/shivdev79/HPC-Based-Large-Scale-Graph-Processing-Engine) | BFS, shortest path, WCC and PageRank on large sparse graphs. | ![C++17](https://img.shields.io/badge/C%2B%2B17-000?style=flat-square&logo=cplusplus) ![OpenMP](https://img.shields.io/badge/OpenMP-000?style=flat-square) ![MPI](https://img.shields.io/badge/MPI-000?style=flat-square) ![CMake](https://img.shields.io/badge/CMake-000?style=flat-square&logo=cmake) | — |
-| 05 | [StudyMind AI](https://github.com/shivdev79/adaptive-study-ai) | RAG study platform with cited answers, quizzes and weak-topic tracking. | ![Next.js](https://img.shields.io/badge/Next.js-000?style=flat-square&logo=nextdotjs) ![TypeScript](https://img.shields.io/badge/TypeScript-000?style=flat-square&logo=typescript) ![FastAPI](https://img.shields.io/badge/FastAPI-000?style=flat-square&logo=fastapi) ![Groq](https://img.shields.io/badge/Groq-000?style=flat-square) ![SQLite](https://img.shields.io/badge/SQLite-000?style=flat-square&logo=sqlite) | [Live ↗](https://adaptive-study-ai-uvt5.vercel.app) |
-| 06 | [5G Edge Orchestration](https://github.com/shivdev79/5G-Intelligent-Resource-Edge-Orchestration-System) | AI network slicing and edge offloading. | ![Python](https://img.shields.io/badge/Python-000?style=flat-square&logo=python) ![FastAPI](https://img.shields.io/badge/FastAPI-000?style=flat-square&logo=fastapi) ![React](https://img.shields.io/badge/React-000?style=flat-square&logo=react) ![Random Forest](https://img.shields.io/badge/Random%20Forest-000?style=flat-square) | [Live ↗](https://5-g-intelligent-resource-edge-orche.vercel.app) |
-| 07 | [MiniLazada](https://github.com/shivdev79/mini_lazada_service_oriented_architecture) | E-commerce platform with 16 SOAP microservices and Saga rollback. | ![Node.js](https://img.shields.io/badge/Node.js-000?style=flat-square&logo=nodedotjs) ![SOAP](https://img.shields.io/badge/SOAP-000?style=flat-square) ![SQLite](https://img.shields.io/badge/SQLite-000?style=flat-square&logo=sqlite) | — |
-| 08 | [ReachInbox Scheduler](https://github.com/shivdev79/-ReachInboxScheduler) | Restart-safe, rate-limited email scheduling. | ![TypeScript](https://img.shields.io/badge/TypeScript-000?style=flat-square&logo=typescript) ![Express](https://img.shields.io/badge/Express-000?style=flat-square&logo=express) ![Next.js](https://img.shields.io/badge/Next.js-000?style=flat-square&logo=nextdotjs) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-000?style=flat-square&logo=postgresql) ![Redis](https://img.shields.io/badge/Redis-000?style=flat-square&logo=redis) ![BullMQ](https://img.shields.io/badge/BullMQ-000?style=flat-square) ![Elasticsearch](https://img.shields.io/badge/Elasticsearch-000?style=flat-square&logo=elasticsearch) | [Live ↗](https://reachinbox-frontend-qukq.onrender.com/) |
-
-## Tech Stack
-
-**Languages**  
-![C++](https://skillicons.dev/icons?i=cpp) ![C](https://skillicons.dev/icons?i=c) ![Java](https://skillicons.dev/icons?i=java) ![Python](https://skillicons.dev/icons?i=python) ![TypeScript](https://skillicons.dev/icons?i=ts) ![JavaScript](https://skillicons.dev/icons?i=js)
-
-**AI / ML**  
-![TensorFlow](https://skillicons.dev/icons?i=tensorflow) ![Keras](https://img.shields.io/badge/Keras-222?style=flat-square&logo=keras&logoColor=D00000) ![scikit-learn](https://img.shields.io/badge/scikit--learn-222?style=flat-square&logo=scikitlearn&logoColor=F7931E) ![XGBoost](https://img.shields.io/badge/XGBoost-222?style=flat-square) ![LightGBM](https://img.shields.io/badge/LightGBM-222?style=flat-square) ![OpenCV](https://skillicons.dev/icons?i=opencv) ![Pandas](https://img.shields.io/badge/Pandas-222?style=flat-square&logo=pandas&logoColor=150458) ![NumPy](https://img.shields.io/badge/NumPy-222?style=flat-square&logo=numpy&logoColor=013243)
-
-**Backend / Web**  
-![FastAPI](https://skillicons.dev/icons?i=fastapi) ![Node.js](https://skillicons.dev/icons?i=nodejs) ![Express](https://skillicons.dev/icons?i=express) ![Next.js](https://skillicons.dev/icons?i=nextjs) ![React](https://skillicons.dev/icons?i=react) ![REST APIs](https://img.shields.io/badge/REST%20APIs-222?style=flat-square)
-
-**Data**  
-![PostgreSQL](https://skillicons.dev/icons?i=postgres) ![MySQL](https://skillicons.dev/icons?i=mysql) ![MongoDB](https://skillicons.dev/icons?i=mongodb) ![Redis](https://skillicons.dev/icons?i=redis) ![SQLite](https://img.shields.io/badge/SQLite-222?style=flat-square&logo=sqlite&logoColor=003B57)
-
-**DevOps / Tools**  
-![AWS](https://skillicons.dev/icons?i=aws) ![Docker](https://skillicons.dev/icons?i=docker) ![Git](https://skillicons.dev/icons?i=git) ![Postman](https://skillicons.dev/icons?i=postman) ![Figma](https://skillicons.dev/icons?i=figma) ![Netlify](https://img.shields.io/badge/Netlify-222?style=flat-square&logo=netlify&logoColor=00C7B7) ![Railway](https://img.shields.io/badge/Railway-222?style=flat-square&logo=railway)
-
-## Certifications
-
-- [SAP Generative AI Developer](https://www.credly.com/badges/3147cf60-9592-4b8d-8e3d-a22c81c03ee5/public_url)
-- [GitHub Copilot](https://learn.microsoft.com/en-gb/users/shivanshusinha-8581/credentials/c8c16c994d00765b)
-- [Zero Trust Cyber Associate · Zscaler](https://verify.skilljar.com/c/x6tu5igyew3z)
-
-## GitHub Stats
+## 🏆 Achievements
 
 <p align="center">
-  <img src="https://github-stats-extended.vercel.app/api?username=shivdev79&amp;show_icons=true&amp;include_all_commits=true&amp;theme=onedark" alt="GitHub stats for shivdev79" width="49%" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=shivdev79&amp;theme=onedark" alt="GitHub contribution streak" width="49%" />
+  <img src="assets/xmas-achievements.svg" alt="Achievements: HackNight'25 Winner (HackClub VIT Chennai), Meta PyTorch OpenEnv x Scaler 2026 Finalist (Top ~2.5% of 31,000+ teams), Flipkart GRID 7.0 National Semi-Finalist, CTech (2023-27) Top Achievers Award (Top 19 students), IEEE CS SYP High Impact Zonal Event 2026 Rank 7, HackerRank Orchestrate 2026 Global Rank 457" width="100%" />
+</p>
+
+<p align="center"><img src="assets/xmas-divider.svg" alt="" width="100%" /></p>
+
+## 🎁 Featured Projects
+
+<table width="100%">
+  <tr>
+    <td width="50%" valign="top">
+      <h4>01 · <a href="https://github.com/shivdev79/forge-ai">ForgeAI</a> &nbsp; <a href="https://forge-ai-1567.streamlit.app"><img src="https://img.shields.io/badge/Demo_(mock)-0d1f38?style=flat-square&logo=streamlit&logoColor=F43F5E" alt="Demo" align="absmiddle" /></a></h4>
+      <p>Local-first agent factory that builds agents from a brief and documents, then evaluates and refines them.</p>
+      <img src="https://img.shields.io/badge/Python-0b1729?style=flat-square&logo=python&logoColor=7DD3FC" alt="Python" />
+      <img src="https://img.shields.io/badge/Streamlit-0b1729?style=flat-square&logo=streamlit&logoColor=F43F5E" alt="Streamlit" />
+      <img src="https://img.shields.io/badge/Ollama-0b1729?style=flat-square&logoColor=F8FAFC" alt="Ollama" />
+      <img src="https://img.shields.io/badge/Docker-0b1729?style=flat-square&logo=docker&logoColor=38BDF8" alt="Docker" />
+    </td>
+    <td width="50%" valign="top">
+      <h4>02 · <a href="https://github.com/shivdev79/agent-boundary-v1">AgentBoundary-v1</a> &nbsp; <a href="https://huggingface.co/spaces/Shivanshu31/agentboundary-v1"><img src="https://img.shields.io/badge/Live_%E2%86%97-047857?style=flat-square" alt="Live Demo" align="absmiddle" /></a></h4>
+      <p>OpenEnv RL environment teaching agents when to act, ask, escalate or refuse.</p>
+      <img src="https://img.shields.io/badge/Python-0b1729?style=flat-square&logo=python&logoColor=7DD3FC" alt="Python" />
+      <img src="https://img.shields.io/badge/OpenEnv-0b1729?style=flat-square&logoColor=FBBF24" alt="OpenEnv" />
+      <img src="https://img.shields.io/badge/FastAPI-0b1729?style=flat-square&logo=fastapi&logoColor=34D399" alt="FastAPI" />
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>03 · <a href="https://github.com/shivdev79/Resilient-Consumer-Banking-Service">Resilient Banking Service</a></h4>
+      <p>Circuit breakers, idempotency, caching and ML-based failure prediction · <strong>296 tests</strong>.</p>
+      <img src="https://img.shields.io/badge/TypeScript-0b1729?style=flat-square&logo=typescript&logoColor=38BDF8" alt="TypeScript" />
+      <img src="https://img.shields.io/badge/Node.js-0b1729?style=flat-square&logo=nodedotjs&logoColor=34D399" alt="Node.js" />
+      <img src="https://img.shields.io/badge/Redis-0b1729?style=flat-square&logo=redis&logoColor=F43F5E" alt="Redis" />
+      <img src="https://img.shields.io/badge/LightGBM-0b1729?style=flat-square&logoColor=FBBF24" alt="LightGBM" />
+      <img src="https://img.shields.io/badge/Prometheus-0b1729?style=flat-square&logo=prometheus&logoColor=F97316" alt="Prometheus" />
+      <img src="https://img.shields.io/badge/Docker-0b1729?style=flat-square&logo=docker&logoColor=38BDF8" alt="Docker" />
+    </td>
+    <td width="50%" valign="top">
+      <h4>04 · <a href="https://github.com/shivdev79/HPC-Based-Large-Scale-Graph-Processing-Engine">HPC Graph Engine</a></h4>
+      <p>BFS, shortest path, WCC and PageRank on large sparse graphs.</p>
+      <img src="https://img.shields.io/badge/C%2B%2B17-0b1729?style=flat-square&logo=cplusplus&logoColor=7DD3FC" alt="C++17" />
+      <img src="https://img.shields.io/badge/OpenMP-0b1729?style=flat-square&logoColor=A78BFA" alt="OpenMP" />
+      <img src="https://img.shields.io/badge/MPI-0b1729?style=flat-square&logoColor=F472D0" alt="MPI" />
+      <img src="https://img.shields.io/badge/CMake-0b1729?style=flat-square&logo=cmake&logoColor=34D399" alt="CMake" />
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>05 · <a href="https://github.com/shivdev79/adaptive-study-ai">StudyMind AI</a> &nbsp; <a href="https://adaptive-study-ai-uvt5.vercel.app"><img src="https://img.shields.io/badge/Live_%E2%86%97-047857?style=flat-square" alt="Live Demo" align="absmiddle" /></a></h4>
+      <p>RAG study platform with cited answers, quizzes and weak-topic tracking.</p>
+      <img src="https://img.shields.io/badge/Next.js-0b1729?style=flat-square&logo=nextdotjs&logoColor=F8FAFC" alt="Next.js" />
+      <img src="https://img.shields.io/badge/TypeScript-0b1729?style=flat-square&logo=typescript&logoColor=38BDF8" alt="TypeScript" />
+      <img src="https://img.shields.io/badge/FastAPI-0b1729?style=flat-square&logo=fastapi&logoColor=34D399" alt="FastAPI" />
+      <img src="https://img.shields.io/badge/Groq-0b1729?style=flat-square&logoColor=FBBF24" alt="Groq" />
+      <img src="https://img.shields.io/badge/SQLite-0b1729?style=flat-square&logo=sqlite&logoColor=7DD3FC" alt="SQLite" />
+    </td>
+    <td width="50%" valign="top">
+      <h4>06 · <a href="https://github.com/shivdev79/5G-Intelligent-Resource-Edge-Orchestration-System">5G Edge Orchestration</a> &nbsp; <a href="https://5-g-intelligent-resource-edge-orche.vercel.app"><img src="https://img.shields.io/badge/Live_%E2%86%97-047857?style=flat-square" alt="Live Demo" align="absmiddle" /></a></h4>
+      <p>AI network slicing and edge offloading framework.</p>
+      <img src="https://img.shields.io/badge/Python-0b1729?style=flat-square&logo=python&logoColor=7DD3FC" alt="Python" />
+      <img src="https://img.shields.io/badge/FastAPI-0b1729?style=flat-square&logo=fastapi&logoColor=34D399" alt="FastAPI" />
+      <img src="https://img.shields.io/badge/React-0b1729?style=flat-square&logo=react&logoColor=38BDF8" alt="React" />
+      <img src="https://img.shields.io/badge/Random_Forest-0b1729?style=flat-square&logoColor=F472D0" alt="Random Forest" />
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>07 · <a href="https://github.com/shivdev79/mini_lazada_service_oriented_architecture">MiniLazada</a></h4>
+      <p>E-commerce platform with 16 SOAP microservices and Saga rollback.</p>
+      <img src="https://img.shields.io/badge/Node.js-0b1729?style=flat-square&logo=nodedotjs&logoColor=34D399" alt="Node.js" />
+      <img src="https://img.shields.io/badge/SOAP-0b1729?style=flat-square&logoColor=FBBF24" alt="SOAP" />
+      <img src="https://img.shields.io/badge/SQLite-0b1729?style=flat-square&logo=sqlite&logoColor=7DD3FC" alt="SQLite" />
+    </td>
+    <td width="50%" valign="top">
+      <h4>08 · <a href="https://github.com/shivdev79/-ReachInboxScheduler">ReachInbox Scheduler</a> &nbsp; <a href="https://reachinbox-frontend-qukq.onrender.com/"><img src="https://img.shields.io/badge/Live_%E2%86%97-047857?style=flat-square" alt="Live Demo" align="absmiddle" /></a></h4>
+      <p>Restart-safe, rate-limited email scheduling.</p>
+      <img src="https://img.shields.io/badge/TypeScript-0b1729?style=flat-square&logo=typescript&logoColor=38BDF8" alt="TypeScript" />
+      <img src="https://img.shields.io/badge/Express-0b1729?style=flat-square&logo=express&logoColor=F8FAFC" alt="Express" />
+      <img src="https://img.shields.io/badge/Next.js-0b1729?style=flat-square&logo=nextdotjs&logoColor=F8FAFC" alt="Next.js" />
+      <img src="https://img.shields.io/badge/PostgreSQL-0b1729?style=flat-square&logo=postgresql&logoColor=7DD3FC" alt="PostgreSQL" />
+      <img src="https://img.shields.io/badge/Redis-0b1729?style=flat-square&logo=redis&logoColor=F43F5E" alt="Redis" />
+      <img src="https://img.shields.io/badge/BullMQ-0b1729?style=flat-square&logoColor=FBBF24" alt="BullMQ" />
+      <img src="https://img.shields.io/badge/Elasticsearch-0b1729?style=flat-square&logo=elasticsearch&logoColor=34D399" alt="Elasticsearch" />
+    </td>
+  </tr>
+</table>
+
+<p align="center"><img src="assets/xmas-divider.svg" alt="" width="100%" /></p>
+
+## ❄️ Tech Stack & Certifications
+
+<table width="100%">
+  <tr>
+    <td width="22%"><strong>Languages</strong></td>
+    <td>
+      <img src="https://skillicons.dev/icons?i=cpp,c,java,python,ts,js&theme=dark" alt="C++, C, Java, Python, TypeScript, JavaScript" height="36" />
+    </td>
+  </tr>
+  <tr>
+    <td><strong>AI / ML</strong></td>
+    <td>
+      <img src="https://skillicons.dev/icons?i=tensorflow,opencv&theme=dark" alt="TensorFlow, OpenCV" height="36" align="absmiddle" />&nbsp;
+      <img src="https://img.shields.io/badge/Keras-0b1729?style=flat-square&logo=keras&logoColor=F43F5E" alt="Keras" align="absmiddle" />
+      <img src="https://img.shields.io/badge/scikit--learn-0b1729?style=flat-square&logo=scikitlearn&logoColor=FBBF24" alt="scikit-learn" align="absmiddle" />
+      <img src="https://img.shields.io/badge/XGBoost-0b1729?style=flat-square&logoColor=38BDF8" alt="XGBoost" align="absmiddle" />
+      <img src="https://img.shields.io/badge/LightGBM-0b1729?style=flat-square&logoColor=34D399" alt="LightGBM" align="absmiddle" />
+      <img src="https://img.shields.io/badge/Pandas-0b1729?style=flat-square&logo=pandas&logoColor=A78BFA" alt="Pandas" align="absmiddle" />
+      <img src="https://img.shields.io/badge/NumPy-0b1729?style=flat-square&logo=numpy&logoColor=7DD3FC" alt="NumPy" align="absmiddle" />
+    </td>
+  </tr>
+  <tr>
+    <td><strong>Backend / Web</strong></td>
+    <td>
+      <img src="https://skillicons.dev/icons?i=fastapi,nodejs,express,nextjs,react&theme=dark" alt="FastAPI, Node.js, Express, Next.js, React" height="36" align="absmiddle" />&nbsp;
+      <img src="https://img.shields.io/badge/REST_APIs-0b1729?style=flat-square&logoColor=7DD3FC" alt="REST APIs" align="absmiddle" />
+    </td>
+  </tr>
+  <tr>
+    <td><strong>Data</strong></td>
+    <td>
+      <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis&theme=dark" alt="PostgreSQL, MySQL, MongoDB, Redis" height="36" align="absmiddle" />&nbsp;
+      <img src="https://img.shields.io/badge/SQLite-0b1729?style=flat-square&logo=sqlite&logoColor=7DD3FC" alt="SQLite" align="absmiddle" />
+    </td>
+  </tr>
+  <tr>
+    <td><strong>DevOps / Tools</strong></td>
+    <td>
+      <img src="https://skillicons.dev/icons?i=aws,docker,git,postman,figma&theme=dark" alt="AWS, Docker, Git, Postman, Figma" height="36" align="absmiddle" />&nbsp;
+      <img src="https://img.shields.io/badge/Netlify-0b1729?style=flat-square&logo=netlify&logoColor=34D399" alt="Netlify" align="absmiddle" />
+      <img src="https://img.shields.io/badge/Railway-0b1729?style=flat-square&logo=railway&logoColor=F472D0" alt="Railway" align="absmiddle" />
+    </td>
+  </tr>
+  <tr>
+    <td><strong>Certifications</strong></td>
+    <td>
+      <a href="https://www.credly.com/badges/3147cf60-9592-4b8d-8e3d-a22c81c03ee5/public_url"><img src="https://img.shields.io/badge/SAP_Generative_AI_Developer-0d1f38?style=flat-square&logo=sap&logoColor=38BDF8" alt="SAP Generative AI Developer" /></a>
+      <a href="https://learn.microsoft.com/en-gb/users/shivanshusinha-8581/credentials/c8c16c994d00765b"><img src="https://img.shields.io/badge/GitHub_Copilot-0d1f38?style=flat-square&logo=githubcopilot&logoColor=F472D0" alt="GitHub Copilot" /></a>
+      <a href="https://verify.skilljar.com/c/x6tu5igyew3z"><img src="https://img.shields.io/badge/Zero_Trust_Cyber_Associate_%C2%B7_Zscaler-0d1f38?style=flat-square&logo=zscaler&logoColor=34D399" alt="Zero Trust Cyber Associate · Zscaler" /></a>
+    </td>
+  </tr>
+</table>
+
+<p align="center"><img src="assets/xmas-divider.svg" alt="" width="100%" /></p>
+
+## 📊 GitHub Winter Telemetry
+
+<p align="center">
+  <img src="https://github-stats-extended.vercel.app/api?username=shivdev79&amp;show_icons=true&amp;include_all_commits=true&amp;hide_border=false&amp;bg_color=091322&amp;title_color=7dd3fc&amp;icon_color=fbbf24&amp;text_color=e2e8f0&amp;border_color=1e3a5f&amp;border_radius=14" alt="GitHub stats for shivdev79" width="49%" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=shivdev79&amp;background=091322&amp;border=1e3a5f&amp;border_radius=14&amp;stroke=1e3a5f&amp;ring=f43f5e&amp;fire=fbbf24&amp;currStreakNum=e2e8f0&amp;sideNums=e2e8f0&amp;currStreakLabel=34d399&amp;sideLabels=7dd3fc&amp;dates=94a3b8" alt="GitHub contribution streak" width="49%" />
 </p>
 
 <p align="center">
@@ -90,6 +214,6 @@ Worked on LLM, RAG and AI agent solutions, REST API integrations, model evaluati
   </picture>
 </p>
 
-<img src="assets/divider.svg" alt="" width="100%" />
-
-<p align="center"><strong>Open to internships and collaboration.</strong></p>
+<p align="center">
+  <img src="assets/xmas-footer.svg" alt="Season's Greetings & Happy Building — Open to internships, research and collaboration" width="100%" />
+</p>
