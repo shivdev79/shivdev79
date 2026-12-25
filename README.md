@@ -3,11 +3,11 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=18&duration=2800&pause=850&color=56D4DD&center=true&vCenter=true&width=620&lines=AI+Engineer+in+the+making;RAG+%26+AI+Agents;Backend+%26+Distributed+Systems;Hackathon+Winner" alt="AI Engineer in the making · RAG & AI Agents · Backend & Distributed Systems · Hackathon Winner" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=18&duration=3200&pause=900&color=F472D0&center=true&vCenter=true&width=620&lines=AI+Engineer+in+the+making;RAG+%26+AI+Agents;Backend+%26+Distributed+Systems;Hackathon+Winner" alt="AI Engineer in the making · RAG & AI Agents · Backend & Distributed Systems · Hackathon Winner" />
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/shivanshu-sinha-a5908019b/"><img src="https://img.shields.io/badge/LinkedIn-0D1117?style=flat-square&logo=linkedin&logoColor=56D4DD" alt="LinkedIn" /></a>
+  <a href="https://www.linkedin.com/in/shivanshu-sinha-a5908019b/"><img src="https://img.shields.io/badge/LinkedIn-171923?style=flat-square&logo=linkedin&logoColor=F472D0" alt="LinkedIn" /></a>
   <a href="mailto:shivanshusinha79@gmail.com"><img src="https://img.shields.io/badge/Email-0D1117?style=flat-square&logo=gmail&logoColor=BD93F9" alt="Email" /></a>
   <a href="https://leetcode.com/u/Shivanshu1567/"><img src="https://img.shields.io/badge/LeetCode-0D1117?style=flat-square&logo=leetcode&logoColor=F0B45A" alt="LeetCode" /></a>
   <a href="https://www.geeksforgeeks.org/profile/predator_79"><img src="https://img.shields.io/badge/GeeksforGeeks-0D1117?style=flat-square&logo=geeksforgeeks&logoColor=7BC96F" alt="GeeksforGeeks" /></a>

@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 8" role="img" aria-label="Cyan to violet glowing divider">
-  <defs><linearGradient id="g"><stop stop-color="#56d4dd" stop-opacity="0"/><stop offset=".18" stop-color="#56d4dd"/><stop offset=".5" stop-color="#8c9cf7"/><stop offset=".82" stop-color="#bd93f9"/><stop offset="1" stop-color="#bd93f9" stop-opacity="0"/></linearGradient><filter id="blur" x="-10%" y="-100%" width="120%" height="300%"><feGaussianBlur stdDeviation="2.2"/></filter></defs>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 8" role="img" aria-label="Soft magenta to lilac glowing divider">
+  <defs><linearGradient id="g"><stop stop-color="#f472d0" stop-opacity="0"/><stop offset=".18" stop-color="#f472d0"/><stop offset=".5" stop-color="#d47be2"/><stop offset=".82" stop-color="#a78bfa"/><stop offset="1" stop-color="#a78bfa" stop-opacity="0"/></linearGradient><filter id="blur" x="-10%" y="-100%" width="120%" height="300%"><feGaussianBlur stdDeviation="2.2"/></filter></defs>
   <path d="M0 4h1200" stroke="url(#g)" stroke-width="5" opacity=".45" filter="url(#blur)"/>
   <path d="M0 4h1200" stroke="url(#g)" stroke-width="1"/>
   <path d="M0 4h1200" stroke="#fff" stroke-opacity=".24" stroke-width=".5"><animate attributeName="stroke-opacity" values=".08;.32;.08" dur="3.5s" repeatCount="indefinite"/></path>
