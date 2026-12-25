@@ -36,6 +36,8 @@
   <g fill="none" stroke="url(#accent)" stroke-width="1.45" opacity=".62">
     <path d="M689 170 772 111 874 135 923 211 851 270 751 253 689 170M772 111 851 270M874 135 751 253M923 211 1010 155 1090 191 1138 116 1062 78 1010 155M1090 191 1080 270 1002 249 923 211"/>
     <path d="M874 135 936 78M689 170 638 214M1090 191 1154 250" stroke-dasharray="4 9"><animate attributeName="stroke-dashoffset" from="0" to="-26" dur="6s" repeatCount="indefinite"/></path>
+    <circle r="3.5" fill="#fff0fb" stroke="none" filter="url(#shine)"><animateMotion dur="8s" repeatCount="indefinite" path="M689 170 772 111 874 135 923 211 1010 155 1090 191 1138 116"/></circle>
+    <circle r="2.5" fill="#eadcff" stroke="none" filter="url(#shine)"><animateMotion dur="10s" begin="-4s" repeatCount="indefinite" path="M751 253 851 270 923 211 1010 155 1062 78"/></circle>
   </g>
   <g fill="#171621" stroke="url(#accent)" stroke-width="2" filter="url(#shine)">
     <circle cx="689" cy="170" r="5"><animate attributeName="r" values="4;6;4" dur="3.3s" repeatCount="indefinite"/></circle>

@@ -17,9 +17,9 @@
 
 ## About Me
 
-<p align="center"><img src="assets/about-coding.svg" alt="Animated full-width scene: code editor, neural connections, and drifting magenta particles" width="100%" /></p>
+<p align="center"><img src="assets/about-coding.svg" alt="Compact animated scene: code editor, neural connections, and drifting magenta particles" width="70%" /></p>
 
-- B.Tech in Computer Science and Engineering at SRM Institute of Science and Technology, Chennai (2023–present) · CGPA **9.56**
+- B.Tech in Computer Science and Engineering at SRM Institute of Science and Technology, Chennai (2023–present)
 - I build RAG applications, AI agents, resilient backends and parallel systems.
 - **300+** LeetCode and **700+** GeeksforGeeks problems; Codeforces rating **1148**.
 
